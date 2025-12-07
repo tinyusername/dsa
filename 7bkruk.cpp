@@ -1,4 +1,3 @@
-
 #include<iostream>
 #include<stdlib.h>
 using namespace std;
@@ -72,4 +71,5 @@ int kru::uni(int i,int j)
                         return 1;
         }
 }
+
 
